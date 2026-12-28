@@ -65,9 +65,12 @@ Always curious and learning, I aim to turn ideas into impactful digital experien
 
 ## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"> Activity Graph
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=md-alamin2&theme=github-compact&area=true&hide_border=true" />
-</p>
+</p> -->
+[![Alamin's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=md-alamin2&theme=github-compact&area=true&hide_border=true)](https://github.com/md-alamin2)
+
+
 
 ---
 
